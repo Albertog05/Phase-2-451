@@ -1,7 +1,8 @@
 # Network Malware Scanner
 
 CECS 451 Artificial Intelligence, Term Project, Team 21
-
+Team members: Alberto Gaspar, Omar Juarez, Jorge Gonsalez, Fabian Duran
+Pitch video: [paste YouTube URL once uploaded]
 Repository: https://github.com/Albertog05/Phase-2-451
 
 A machine learning tool that scores network traffic for malware-like behavior. A Random Forest reads windows of 10 packets and gives each window a probability of being malicious. A web app lets you run a scan, see a summary and the highest scoring windows, download a CSV report, and review earlier scans.
@@ -25,6 +26,8 @@ A machine learning tool that scores network traffic for malware-like behavior. A
 13. [Responsible use](#13-responsible-use)
 14. [Citations](#14-citations)
 15. [References](#15-references)
+16. [Team Members and Contribution](#16-Team-members-and-Contribution)
+17. [Business-value-and-audience](#17-Business-value-and-audience)
 
 ---
 
@@ -368,8 +371,20 @@ Machine learning methods (documentation for the tools used):
 - scikit-learn. Preprocessing data (StandardScaler, one-hot encoding). https://scikit-learn.org/stable/modules/preprocessing.html
 - scikit-learn. Metrics and scoring (precision, recall, F1, ROC AUC). https://scikit-learn.org/stable/modules/model_evaluation.html
 
+## 16. Team and Contributions: 
 Capturing and reading network traffic:
+| Member | Contributions |
+|---|---|
+| Jorge Gonsalez | Data pipeline, tuning, final test |
+| Omar Juarez | README, Wireshark captures, Models B and C |
+| Alberto Gaspar | Web app, WS_pcap.py |
+| Fabian Duran | Final fixes, repo review, report |
 
+##17. Business and Audience:
+The Audience is intended for small IT teams at clinics, small hospitals, firms, banks which can't afford detection tools or a dedicated analyst team. 
+Value: A ranked list of suspicious traffic windows with reasoning, so staff review a log. 
+Scalability: the model is small and scored 2,000 windows under a second with high %. 
+Scope: Validated on sandboxed IoT malware only, Hospitals and Banks are future partners(see Sec 12.)
 - Wireshark Foundation. Wireshark User's Guide. https://www.wireshark.org/docs/wsug_html_chunked/
 - The Tcpdump Group. tcpdump manual page. https://www.tcpdump.org/manpages/tcpdump.1.html
 - dpkt documentation. https://dpkt.readthedocs.io/
