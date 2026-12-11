@@ -2,7 +2,7 @@
 
 CECS 451 Artificial Intelligence, Term Project, Team 21
 Team members: Alberto Gaspar, Omar Juarez, Jorge Gonsalez, Fabian Duran
-Pitch video: [paste YouTube URL once uploaded]
+Pitch video: [https://www.youtube.com/watch?v=lVKCFXciF8Y](url)
 Repository: https://github.com/Albertog05/Phase-2-451
 
 A machine learning tool that scores network traffic for malware-like behavior. A Random Forest reads windows of 10 packets and gives each window a probability of being malicious. A web app lets you run a scan, see a summary and the highest scoring windows, download a CSV report, and review earlier scans.
