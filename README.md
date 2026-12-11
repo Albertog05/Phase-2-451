@@ -3,6 +3,7 @@
 CECS 451 Artificial Intelligence, Term Project, Team 21
 Team members: Alberto Gaspar, Omar Juarez, Jorge Gonsalez, Fabian Duran
 Pitch video: [Watch the Network Malware Scanner Pitch Video on YouTube](https://www.youtube.com/watch?v=lVKCFXciF8Y)
+
 [![Network Malware Scanner Pitch Video](https://img.youtube.com/vi/lVKCFXciF8Y/0.jpg)](https://www.youtube.com/watch?v=lVKCFXciF8Y)
 
 Repository: https://github.com/Albertog05/Phase-2-451
